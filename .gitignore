@@ -1,0 +1,12 @@
+build/
+dist/
+target/
+toolchain/
+mysql-*/
+*.log
+*.zip
+*.msi
+.idea/
+*.iml
+.env
+*.class
